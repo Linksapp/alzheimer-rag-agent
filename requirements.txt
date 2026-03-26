@@ -1,0 +1,11 @@
+Bio==1.8.1
+biopython==1.86
+chromadb==1.5.5
+ipython==8.12.3
+ipywidgets==8.1.8
+matplotlib==3.10.8
+numpy==2.4.3
+pandas==3.0.1
+seaborn==0.13.2
+torch==2.8.0+cu126
+transformers==5.2.0
